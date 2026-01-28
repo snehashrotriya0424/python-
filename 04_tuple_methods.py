@@ -1,0 +1,6 @@
+a=(1,45, 3245,6, False,'rohan')
+print(a)
+no = a.count(45)
+print (no)
+i=a.index(3245)
+print(i)

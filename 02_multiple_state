@@ -1,0 +1,3 @@
+a = int(input(enter your ageelse:
+    print("you are below the age of consent ")else:
+    pr))
